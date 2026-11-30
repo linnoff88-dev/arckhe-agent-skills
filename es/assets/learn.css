@@ -48,19 +48,19 @@ html {
 
 :root {
   /* Âmbar / marca (primary) — base FACC15 */
-  --c-amber-h: 48;
-  --c-amber-s: 96%;
-  --c-amber-l: 53%;
+  --c-amber-h: 252;
+  --c-amber-s: 37%;
+  --c-amber-l: 58%;
 
   /* Ciano / acento-2 — base 38bdf8 */
-  --c-cyan-h: 199;
-  --c-cyan-s: 92%;
-  --c-cyan-l: 60%;
+  --c-cyan-h: 212;
+  --c-cyan-s: 16%;
+  --c-cyan-l: 48%;
 
   /* Sky — links externos ARCKHé AI */
-  --c-sky-h: 204;
-  --c-sky-s: 94%;
-  --c-sky-l: 58%;
+  --c-sky-h: 212;
+  --c-sky-s: 16%;
+  --c-sky-l: 48%;
 
   /* Famílias de trilha (slugs de --data-accent). HSL aproximando Tailwind. */
   --c-emerald-h: 160; --c-emerald-s: 84%; --c-emerald-l: 39%; /* T1 */
@@ -71,7 +71,7 @@ html {
   --c-rose-h:    350; --c-rose-s:    89%; --c-rose-l:    60%; /* T6 */
 
   /* Estados semânticos de anotação/feedback (independem de tema) */
-  --c-doubt-h: 25;  --c-doubt-s: 95%; --c-doubt-l: 53%;  /* dúvida (laranja) */
+  --c-doubt-h: 252;  --c-doubt-s: 37%; --c-doubt-l: 58%;  /* dúvida (laranja) */
   --c-ok-h:    142; --c-ok-s:    71%; --c-ok-l:    45%;  /* acerto */
   --c-warn-h:  0;   --c-warn-s:   72%; --c-warn-l:   51%; /* erro/alerta */
 
@@ -611,7 +611,7 @@ html[data-reduced-motion="reduce"] *::after {
 }
 
 /* tintas — usam alpha sobre o texto p/ não derrubar contraste do glifo */
-.arckhe-hl[data-hl="yellow"] { background-color: hsl(48  100% 50% / 0.32); }
+.arckhe-hl[data-hl="yellow"] { background-color: hsl(252  37% 58% / 0.32); }
 .arckhe-hl[data-hl="green"]  { background-color: hsl(142 71%  45% / 0.28); }
 .arckhe-hl[data-hl="blue"]   { background-color: hsl(204 94%  58% / 0.26); }
 .arckhe-hl[data-hl="pink"]   { background-color: hsl(330 81%  60% / 0.26); }
@@ -620,7 +620,7 @@ html[data-reduced-motion="reduce"] *::after {
   border-bottom: 2px solid hsl(var(--c-doubt-h) var(--c-doubt-s) var(--c-doubt-l) / 0.7);
 }
 /* em dark, sobe um pouco o alpha p/ visibilidade */
-.dark .arckhe-hl[data-hl="yellow"] { background-color: hsl(48  100% 55% / 0.30); }
+.dark .arckhe-hl[data-hl="yellow"] { background-color: hsl(252  37% 63% / 0.30); }
 .dark .arckhe-hl[data-hl="green"]  { background-color: hsl(142 71%  55% / 0.30); }
 .dark .arckhe-hl[data-hl="blue"]   { background-color: hsl(204 94%  62% / 0.30); }
 .dark .arckhe-hl[data-hl="pink"]   { background-color: hsl(330 81%  66% / 0.30); }
@@ -676,7 +676,7 @@ html[data-reduced-motion="reduce"] *::after {
   border: 2px solid hsl(0 0% 100% / 0.35);
   cursor: pointer;
 }
-.arckhe-swatch[data-hl="yellow"] { background: hsl(48  100% 50%); }
+.arckhe-swatch[data-hl="yellow"] { background: hsl(252  37% 58%); }
 .arckhe-swatch[data-hl="green"]  { background: hsl(142 71%  45%); }
 .arckhe-swatch[data-hl="blue"]   { background: hsl(204 94%  52%); }
 .arckhe-swatch[data-hl="pink"]   { background: hsl(330 81%  58%); }
