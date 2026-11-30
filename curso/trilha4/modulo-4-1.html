@@ -1,15 +1,16 @@
 <!DOCTYPE html>
 <html class="dark" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <script>
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'arckhe-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('inema.prefs');
+      var raw = localStorage.getItem('arckhe.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -19,19 +20,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'inema-dark';
+        else if (legacy === 'dark') p.theme = 'arckhe-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'arckhe-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['inema-dark'];
+    var t = THEMES[p.theme] || THEMES['arckhe-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -48,7 +49,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--inema-font-scale', (scale / 100).toString());
+    s.setProperty('--arckhe-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -76,16 +77,16 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Compare qualidade, custo e esforço | Agent Skills · INEMA</title>
-<meta content="Curso completo de skills no Codex: engenharia reversa, gatilhos, liberdade, verificação, custo e melhoria contínua. Formato INEMA v2." name="description"/>
-<meta content="agent-skills-codex" name="inema-course"/>
+<title>Compare qualidade, custo e esforço | Agent Skills · ARCKHé AI</title>
+<meta content="Curso completo de skills no Codex: engenharia reversa, gatilhos, liberdade, verificação, custo e melhoria contínua. Formato ARCKHé AI v2." name="description"/>
+<meta content="agent-skills-codex" name="arckhe-course"/>
 <meta content="../../" name="course-root"/>
-<script data-inema-manifest="" type="application/json">{"course": "agent-skills-codex", "tracks": [{"n": "1", "title": "Fundamentos", "modules": [{"id": "1-1", "title": "Entenda o que uma skill ensina", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Comece pelo resultado aprovado", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Construção", "modules": [{"id": "2-1", "title": "Construa uma skill com um trabalho claro", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Calibre a liberdade do agente", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Verificação", "modules": [{"id": "3-1", "title": "Verifique com evidências", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Faça uma revisão visual de verdade", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "Evolução", "modules": [{"id": "4-1", "title": "Compare qualidade, custo e esforço", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Evolua e entregue sua primeira skill", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-arckhe-manifest="" type="application/json">{"course": "agent-skills-codex", "tracks": [{"n": "1", "title": "Fundamentos", "modules": [{"id": "1-1", "title": "Entenda o que uma skill ensina", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Comece pelo resultado aprovado", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Construção", "modules": [{"id": "2-1", "title": "Construa uma skill com um trabalho claro", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Calibre a liberdade do agente", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Verificação", "modules": [{"id": "3-1", "title": "Verifique com evidências", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Faça uma revisão visual de verdade", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "Evolução", "modules": [{"id": "4-1", "title": "Compare qualidade, custo e esforço", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Evolua e entregue sua primeira skill", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <link href="../../assets/patches.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/agent-skills/curso/trilha4/modulo-4-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/agent-skills/en/curso/trilha4/modulo-4-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/agent-skills/es/curso/trilha4/modulo-4-1.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/agent-skills/curso/trilha4/modulo-4-1.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/agent-skills/curso/trilha4/modulo-4-1.html" rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #38bdf8;outline-offset:4px}body{padding-bottom:75px}</style></head>
+<link href="https://linnoff88-dev.github.io/arckhe-agent-skills/agent-skills/curso/trilha4/modulo-4-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agent-skills/agent-skills/en/curso/trilha4/modulo-4-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agent-skills/agent-skills/es/curso/trilha4/modulo-4-1.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agent-skills/agent-skills/curso/trilha4/modulo-4-1.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agent-skills/agent-skills/curso/trilha4/modulo-4-1.html" rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #697B93;outline-offset:4px}body{padding-bottom:75px}</style></head>
 <body class="track-4">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <nav aria-label="Navegação principal" class="site-nav">
@@ -96,7 +97,7 @@
 </svg>
 <span class="brand-name">AGENT SKILLS</span>
 </a>
-<a class="text-sky-400" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400" href="https://linnoff88-dev.github.io/arckhe-agent-skills/" rel="noopener" target="_blank">ARCKHé AI</a>
 <div class="nav-links">
 <a class="" href="../../curso/trilha1/index.html">
 <span class="nav-full">Fundamentos</span>
@@ -125,61 +126,61 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-inema-journey-open="">Minha jornada</button>
+<button data-arckhe-journey-open="">Minha jornada</button>
 <button data-course-resume="">Continuar leitura</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-inema-appearance-toggle="#appearance">Aparência</button>
-<div class="inema-appearance-pop" data-inema-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-arckhe-appearance-toggle="#appearance">Aparência</button>
+<div class="arckhe-appearance-pop" data-arckhe-appearance="" data-open="false" id="appearance">
 <h3>Tema</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-theme="inema-dark">Escuro</button>
-<button aria-pressed="false" data-inema-set-theme="claro">Claro</button>
-<button aria-pressed="false" data-inema-set-theme="sepia">Sépia</button>
-<button aria-pressed="false" data-inema-set-theme="foco">Foco</button>
-<button aria-pressed="false" data-inema-set-theme="contraste">Alto contraste</button>
+<div class="arckhe-segment">
+<button aria-pressed="false" data-arckhe-set-theme="arckhe-dark">Escuro</button>
+<button aria-pressed="false" data-arckhe-set-theme="claro">Claro</button>
+<button aria-pressed="false" data-arckhe-set-theme="sepia">Sépia</button>
+<button aria-pressed="false" data-arckhe-set-theme="foco">Foco</button>
+<button aria-pressed="false" data-arckhe-set-theme="contraste">Alto contraste</button>
 </div>
 <h3>Fonte</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-font="inter">Inter / sistema</button>
-<button aria-pressed="false" data-inema-set-font="system">Sistema</button>
-<button aria-pressed="false" data-inema-set-font="leitura">Leitura</button>
+<div class="arckhe-segment">
+<button aria-pressed="false" data-arckhe-set-font="inter">Inter / sistema</button>
+<button aria-pressed="false" data-arckhe-set-font="system">Sistema</button>
+<button aria-pressed="false" data-arckhe-set-font="leitura">Leitura</button>
 </div>
 <h3>Tamanho</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-inema-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-inema-set-fontscale="125">125%</button>
+<div class="arckhe-segment">
+<button aria-pressed="false" data-arckhe-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-arckhe-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-arckhe-set-fontscale="125">125%</button>
 </div>
 <h3>Largura de texto</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-linewidth="60">Estreita</button>
-<button aria-pressed="false" data-inema-set-linewidth="68">Média</button>
-<button aria-pressed="false" data-inema-set-linewidth="75">Larga</button>
+<div class="arckhe-segment">
+<button aria-pressed="false" data-arckhe-set-linewidth="60">Estreita</button>
+<button aria-pressed="false" data-arckhe-set-linewidth="68">Média</button>
+<button aria-pressed="false" data-arckhe-set-linewidth="75">Larga</button>
 </div>
 <h3>Entrelinha</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-leading="1.45">Compacta</button>
-<button aria-pressed="false" data-inema-set-leading="1.7">Confortável</button>
+<div class="arckhe-segment">
+<button aria-pressed="false" data-arckhe-set-leading="1.45">Compacta</button>
+<button aria-pressed="false" data-arckhe-set-leading="1.7">Confortável</button>
 </div>
 <h3>Acento dos controles</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-accent="emerald">Verde</button>
-<button aria-pressed="false" data-inema-set-accent="blue">Azul</button>
-<button aria-pressed="false" data-inema-set-accent="purple">Roxo</button>
-<button aria-pressed="false" data-inema-set-accent="amber">Âmbar</button>
-<button aria-pressed="false" data-inema-set-accent="teal">Turquesa</button>
-<button aria-pressed="false" data-inema-set-accent="rose">Rosa</button>
+<div class="arckhe-segment">
+<button aria-pressed="false" data-arckhe-set-accent="emerald">Verde</button>
+<button aria-pressed="false" data-arckhe-set-accent="blue">Azul</button>
+<button aria-pressed="false" data-arckhe-set-accent="purple">Roxo</button>
+<button aria-pressed="false" data-arckhe-set-accent="amber">Âmbar</button>
+<button aria-pressed="false" data-arckhe-set-accent="teal">Turquesa</button>
+<button aria-pressed="false" data-arckhe-set-accent="rose">Rosa</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="curso" role="progressbar">
+<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-arckhe-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-arckhe-meter-frac="">0 de 0</span>
+<span data-arckhe-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="arckhe-bar">
+<div data-arckhe-meter-fill="">
 </div>
 </div>
 </div>
@@ -216,9 +217,9 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="Índice do módulo" class="toc" data-inema-toc="">
+<aside aria-label="Índice do módulo" class="toc" data-arckhe-toc="">
 <h2>Neste módulo</h2>
-<span data-inema-section-counter="">Seção 1 de 6</span>
+<span data-arckhe-section-counter="">Seção 1 de 6</span>
 <ol>
 <li>
 <a href="#topico-1">1. Estabeleça uma configuração de referência</a>
@@ -239,20 +240,20 @@
 <a href="#topico-6">6. Registre uma decisão que pode ser revista</a>
 </li>
 </ol>
-<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="modulo:4-1" role="progressbar">
+<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-arckhe-meter="modulo:4-1" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-arckhe-meter-frac="">0 de 0</span>
+<span data-arckhe-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="arckhe-bar">
+<div data-arckhe-meter-fill="">
 </div>
 </div>
 </div>
 <p class="muted">Selecione um trecho das explicações para grifar ou anotar.</p>
 </aside>
-<article class="lesson-content" data-inema-module="4-1" data-inema-track="4">
-<section class="lesson" data-inema-topic="modulo-4-1#topico-1" id="topico-1">
+<article class="lesson-content" data-arckhe-module="4-1" data-arckhe-track="4">
+<section class="lesson" data-arckhe-topic="modulo-4-1#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
 <h2>Estabeleça uma configuração de referência</h2>
@@ -262,7 +263,7 @@
 <svg aria-label="Skill estável → Casos fixos → Configuração A → Referência medida" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-1-1-grid" patternunits="userSpaceOnUse" width="24">
-<circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
+<circle cx="2" cy="2" fill="#AA85B1" opacity=".13" r="1"></circle>
 </pattern>
 <filter id="d4-1-1-glow">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
@@ -272,39 +273,39 @@
 </femerge>
 </filter>
 <marker id="d4-1-1-arrow" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5">
-<path d="M0 0 7 3.5 0 7" fill="#fbbf24"></path>
+<path d="M0 0 7 3.5 0 7" fill="#AA85B1"></path>
 </marker>
 </defs>
 <rect fill="#0f172a" height="200" width="720"></rect>
 <rect fill="url(#d4-1-1-grid)" height="200" width="720"></rect>
-<path d="M179 65 H192 V91 H197" fill="none" marker-end="url(#d4-1-1-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M179 65 H192 V91 H197" fill="none" marker-end="url(#d4-1-1-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" filter="url(#d4-1-1-glow)" height="72" rx="10" stroke="#fbbf24" stroke-width="2" width="150" x="25" y="25"></rect>
+<rect fill="#111827" filter="url(#d4-1-1-glow)" height="72" rx="10" stroke="#AA85B1" stroke-width="2" width="150" x="25" y="25"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="100.0" y="66.0">Skill estável</text>
 </g>
-<path d="M354 91 H367 V117 H372" fill="none" marker-end="url(#d4-1-1-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M354 91 H367 V117 H372" fill="none" marker-end="url(#d4-1-1-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="200" y="51"></rect>
+<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="200" y="51"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="275.0" y="92.0">Casos fixos</text>
 </g>
-<path d="M529 117 H542 V143 H547" fill="none" marker-end="url(#d4-1-1-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M529 117 H542 V143 H547" fill="none" marker-end="url(#d4-1-1-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="375" y="77"></rect>
+<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="375" y="77"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="450.0" y="118.0">Configuração A</text>
 </g>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="550" y="103"></rect>
+<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="550" y="103"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="625.0" y="144.0">Referência medida</text>
 </g>
 </svg>
 </div>
 <figcaption>Primeiro demonstre que a tarefa é executável; depois procure uma configuração mais econômica.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="arckhe-prose">
 <h3>O que é</h3>
-<p data-inema-block="m4-1-t1-p1" id="m4-1-t1-p1">O walk it down começa com uma configuração capaz de cumprir a tarefa. Registre modelo, esforço disponível, ferramentas, versão da skill e casos usados. Essa é a referência contra a qual alternativas mais leves serão comparadas.</p>
+<p data-arckhe-block="m4-1-t1-p1" id="m4-1-t1-p1">O walk it down começa com uma configuração capaz de cumprir a tarefa. Registre modelo, esforço disponível, ferramentas, versão da skill e casos usados. Essa é a referência contra a qual alternativas mais leves serão comparadas.</p>
 <h3>Por que aprender</h3>
-<p data-inema-block="m4-1-t1-p2" id="m4-1-t1-p2">Sem uma linha de base você não sabe se a queda de qualidade veio da configuração, dos dados ou da instrução. Os nomes e resultados citados no vídeo são exemplos daquele experimento, não uma hierarquia de preços ou desempenho garantida.</p>
+<p data-arckhe-block="m4-1-t1-p2" id="m4-1-t1-p2">Sem uma linha de base você não sabe se a queda de qualidade veio da configuração, dos dados ou da instrução. Os nomes e resultados citados no vídeo são exemplos daquele experimento, não uma hierarquia de preços ou desempenho garantida.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -352,14 +353,14 @@ Registrar: aprovação, tempo, consumo e retrabalho.</code>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-arckhe-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como lido</span>
+<span data-arckhe-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
+<button aria-pressed="false" data-arckhe-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-4-1#topico-2" id="topico-2">
+<section class="lesson" data-arckhe-topic="modulo-4-1#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
 <h2>Compare uma variável por vez</h2>
@@ -369,7 +370,7 @@ Registrar: aprovação, tempo, consumo e retrabalho.</code>
 <svg aria-label="Modelo A → Mesmos casos → Modelo B → Mesma rubrica" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-1-2-grid" patternunits="userSpaceOnUse" width="24">
-<circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
+<circle cx="2" cy="2" fill="#AA85B1" opacity=".13" r="1"></circle>
 </pattern>
 <filter id="d4-1-2-glow">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
@@ -379,39 +380,39 @@ Registrar: aprovação, tempo, consumo e retrabalho.</code>
 </femerge>
 </filter>
 <marker id="d4-1-2-arrow" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5">
-<path d="M0 0 7 3.5 0 7" fill="#fbbf24"></path>
+<path d="M0 0 7 3.5 0 7" fill="#AA85B1"></path>
 </marker>
 </defs>
 <rect fill="#0f172a" height="200" width="720"></rect>
 <rect fill="url(#d4-1-2-grid)" height="200" width="720"></rect>
-<path d="M170 137 H182 V110 H192" fill="none" marker-end="url(#d4-1-2-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M170 137 H182 V110 H192" fill="none" marker-end="url(#d4-1-2-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" filter="url(#d4-1-2-glow)" height="62" rx="10" stroke="#fbbf24" stroke-width="2" width="150" x="20" y="105"></rect>
+<rect fill="#111827" filter="url(#d4-1-2-glow)" height="62" rx="10" stroke="#AA85B1" stroke-width="2" width="150" x="20" y="105"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="95.0" y="141.0">Modelo A</text>
 </g>
-<path d="M345 110 H357 V83 H367" fill="none" marker-end="url(#d4-1-2-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M345 110 H357 V83 H367" fill="none" marker-end="url(#d4-1-2-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="195" y="78"></rect>
+<rect fill="#111827" height="62" rx="10" stroke="#697B93" stroke-width="2" width="150" x="195" y="78"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="114.0">Mesmos casos</text>
 </g>
-<path d="M520 83 H532 V56 H542" fill="none" marker-end="url(#d4-1-2-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M520 83 H532 V56 H542" fill="none" marker-end="url(#d4-1-2-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="370" y="51"></rect>
+<rect fill="#111827" height="62" rx="10" stroke="#697B93" stroke-width="2" width="150" x="370" y="51"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="87.0">Modelo B</text>
 </g>
 <g>
-<rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="24"></rect>
+<rect fill="#111827" height="62" rx="10" stroke="#697B93" stroke-width="2" width="150" x="545" y="24"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="60.0">Mesma rubrica</text>
 </g>
 </svg>
 </div>
 <figcaption>A comparação é justa quando os candidatos enfrentam as mesmas condições relevantes.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="arckhe-prose">
 <h3>O que é</h3>
-<p data-inema-block="m4-1-t2-p1" id="m4-1-t2-p1">Mantenha casos, skill e rubrica iguais ao mudar o modelo. Depois de escolher um candidato, teste outro nível de esforço se a interface oferecer esse controle. Não presuma que todos os modelos aceitam as mesmas opções.</p>
+<p data-arckhe-block="m4-1-t2-p1" id="m4-1-t2-p1">Mantenha casos, skill e rubrica iguais ao mudar o modelo. Depois de escolher um candidato, teste outro nível de esforço se a interface oferecer esse controle. Não presuma que todos os modelos aceitam as mesmas opções.</p>
 <h3>Por que aprender</h3>
-<p data-inema-block="m4-1-t2-p2" id="m4-1-t2-p2">Trocar simultaneamente modelo, prompt e ferramenta impede atribuir a diferença a uma causa. Uma comparação simples e controlada vale mais que uma planilha grande cheia de condições incompatíveis.</p>
+<p data-arckhe-block="m4-1-t2-p2" id="m4-1-t2-p2">Trocar simultaneamente modelo, prompt e ferramenta impede atribuir a diferença a uma causa. Uma comparação simples e controlada vale mais que uma planilha grande cheia de condições incompatíveis.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -464,14 +465,14 @@ Se opções não forem equivalentes, registrar a diferença.</code>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-arckhe-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como lido</span>
+<span data-arckhe-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
+<button aria-pressed="false" data-arckhe-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-4-1#topico-3" id="topico-3">
+<section class="lesson" data-arckhe-topic="modulo-4-1#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
 <h2>Escolha casos que representem o trabalho real</h2>
@@ -481,7 +482,7 @@ Se opções não forem equivalentes, registrar a diferença.</code>
 <svg aria-label="Tela → Fala → Gráficos → Casos reservados" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-1-3-grid" patternunits="userSpaceOnUse" width="24">
-<circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
+<circle cx="2" cy="2" fill="#AA85B1" opacity=".13" r="1"></circle>
 </pattern>
 <filter id="d4-1-3-glow">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
@@ -491,39 +492,39 @@ Se opções não forem equivalentes, registrar a diferença.</code>
 </femerge>
 </filter>
 <marker id="d4-1-3-arrow" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5">
-<path d="M0 0 7 3.5 0 7" fill="#fbbf24"></path>
+<path d="M0 0 7 3.5 0 7" fill="#AA85B1"></path>
 </marker>
 </defs>
 <rect fill="#0f172a" height="200" width="720"></rect>
 <rect fill="url(#d4-1-3-grid)" height="200" width="720"></rect>
-<path d="M225 100 C310 100 315 34 365 34" fill="none" marker-end="url(#d4-1-3-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
-<path d="M225 100 C310 100 315 100 365 100" fill="none" marker-end="url(#d4-1-3-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
-<path d="M225 100 C310 100 315 166 365 166" fill="none" marker-end="url(#d4-1-3-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M225 100 C310 100 315 34 365 34" fill="none" marker-end="url(#d4-1-3-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M225 100 C310 100 315 100 365 100" fill="none" marker-end="url(#d4-1-3-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M225 100 C310 100 315 166 365 166" fill="none" marker-end="url(#d4-1-3-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" filter="url(#d4-1-3-glow)" height="70" rx="10" stroke="#fbbf24" stroke-width="2" width="205" x="20" y="65"></rect>
+<rect fill="#111827" filter="url(#d4-1-3-glow)" height="70" rx="10" stroke="#AA85B1" stroke-width="2" width="205" x="20" y="65"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="122.5" y="105.0">Tela</text>
 </g>
 <g>
-<rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="10"></rect>
+<rect fill="#111827" height="48" rx="10" stroke="#697B93" stroke-width="2" width="325" x="370" y="10"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="39.0">Fala</text>
 </g>
 <g>
-<rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="76"></rect>
+<rect fill="#111827" height="48" rx="10" stroke="#697B93" stroke-width="2" width="325" x="370" y="76"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="105.0">Gráficos</text>
 </g>
 <g>
-<rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="142"></rect>
+<rect fill="#111827" height="48" rx="10" stroke="#697B93" stroke-width="2" width="325" x="370" y="142"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="171.0">Casos reservados</text>
 </g>
 </svg>
 </div>
 <figcaption>A amostra deve refletir o que você recebe, inclusive os casos difíceis que não cabem na média.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="arckhe-prose">
 <h3>O que é</h3>
-<p data-inema-block="m4-1-t3-p1" id="m4-1-t3-p1">No estudo visual do vídeo, um candidato foi melhor em certos recortes e pior em outros. Para descobrir o que serve ao seu trabalho, inclua exemplos de naturezas diferentes: demonstração de tela, fala com poucas imagens e conteúdo com gráficos.</p>
+<p data-arckhe-block="m4-1-t3-p1" id="m4-1-t3-p1">No estudo visual do vídeo, um candidato foi melhor em certos recortes e pior em outros. Para descobrir o que serve ao seu trabalho, inclua exemplos de naturezas diferentes: demonstração de tela, fala com poucas imagens e conteúdo com gráficos.</p>
 <h3>Por que aprender</h3>
-<p data-inema-block="m4-1-t3-p2" id="m4-1-t3-p2">Um único exemplo favorece coincidências. Repita casos importantes e examine onde a configuração falha, não só sua média. Uma taxa alta de aprovação pode esconder um erro grave em um tipo raro, mas essencial.</p>
+<p data-arckhe-block="m4-1-t3-p2" id="m4-1-t3-p2">Um único exemplo favorece coincidências. Repita casos importantes e examine onde a configuração falha, não só sua média. Uma taxa alta de aprovação pode esconder um erro grave em um tipo raro, mas essencial.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -566,14 +567,14 @@ Repetir os casos com maior risco e guardar resultados brutos.</code>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-arckhe-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como lido</span>
+<span data-arckhe-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
+<button aria-pressed="false" data-arckhe-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-4-1#topico-4" id="topico-4">
+<section class="lesson" data-arckhe-topic="modulo-4-1#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
 <h2>Calcule o custo por entrega aceita</h2>
@@ -583,7 +584,7 @@ Repetir os casos com maior risco e guardar resultados brutos.</code>
 <svg aria-label="Tentativas → Custo acumulado → Entregas aceitas → Custo efetivo" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-1-4-grid" patternunits="userSpaceOnUse" width="24">
-<circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
+<circle cx="2" cy="2" fill="#AA85B1" opacity=".13" r="1"></circle>
 </pattern>
 <filter id="d4-1-4-glow">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
@@ -593,39 +594,39 @@ Repetir os casos com maior risco e guardar resultados brutos.</code>
 </femerge>
 </filter>
 <marker id="d4-1-4-arrow" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5">
-<path d="M0 0 7 3.5 0 7" fill="#fbbf24"></path>
+<path d="M0 0 7 3.5 0 7" fill="#AA85B1"></path>
 </marker>
 </defs>
 <rect fill="#0f172a" height="200" width="720"></rect>
 <rect fill="url(#d4-1-4-grid)" height="200" width="720"></rect>
-<path d="M175 100 H193" fill="none" marker-end="url(#d4-1-4-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M175 100 H193" fill="none" marker-end="url(#d4-1-4-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" filter="url(#d4-1-4-glow)" height="74" rx="10" stroke="#fbbf24" stroke-width="2" width="150" x="20" y="63"></rect>
+<rect fill="#111827" filter="url(#d4-1-4-glow)" height="74" rx="10" stroke="#AA85B1" stroke-width="2" width="150" x="20" y="63"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="95.0" y="105.0">Tentativas</text>
 </g>
-<path d="M350 100 H368" fill="none" marker-end="url(#d4-1-4-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M350 100 H368" fill="none" marker-end="url(#d4-1-4-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="195" y="63"></rect>
+<rect fill="#111827" height="74" rx="10" stroke="#697B93" stroke-width="2" width="150" x="195" y="63"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="105.0">Custo acumulado</text>
 </g>
-<path d="M525 100 H543" fill="none" marker-end="url(#d4-1-4-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M525 100 H543" fill="none" marker-end="url(#d4-1-4-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="370" y="63"></rect>
+<rect fill="#111827" height="74" rx="10" stroke="#697B93" stroke-width="2" width="150" x="370" y="63"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="105.0">Entregas aceitas</text>
 </g>
 <g>
-<rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="63"></rect>
+<rect fill="#111827" height="74" rx="10" stroke="#697B93" stroke-width="2" width="150" x="545" y="63"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="105.0">Custo efetivo</text>
 </g>
 </svg>
 </div>
 <figcaption>Os números são sintéticos e servem para aprender a conta; não são preços de modelos.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="arckhe-prose">
 <h3>O que é</h3>
-<p data-inema-block="m4-1-t4-p1" id="m4-1-t4-p1">O preço por chamada é apenas uma parte do custo. Inclua tentativas e correções. No exemplo didático, A gasta 12 unidades para 10 entregas aceitas; B gasta 8 para 5. A custa 1,20 por entrega aceita e B custa 1,60.</p>
+<p data-arckhe-block="m4-1-t4-p1" id="m4-1-t4-p1">O preço por chamada é apenas uma parte do custo. Inclua tentativas e correções. No exemplo didático, A gasta 12 unidades para 10 entregas aceitas; B gasta 8 para 5. A custa 1,20 por entrega aceita e B custa 1,60.</p>
 <h3>Por que aprender</h3>
-<p data-inema-block="m4-1-t4-p2" id="m4-1-t4-p2">A configuração nominalmente barata pode consumir mais recursos por causa do retrabalho. Registre tempo humano separadamente ou estabeleça uma forma explícita de monetizá-lo. Não misture custo de API com assinatura sem explicar o método.</p>
+<p data-arckhe-block="m4-1-t4-p2" id="m4-1-t4-p2">A configuração nominalmente barata pode consumir mais recursos por causa do retrabalho. Registre tempo humano separadamente ou estabeleça uma forma explícita de monetizá-lo. Não misture custo de API com assinatura sem explicar o método.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -671,11 +672,11 @@ Tempo de revisão humana: registrar em coluna separada.</code>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-arckhe-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como lido</span>
+<span data-arckhe-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
+<button aria-pressed="false" data-arckhe-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
 <section aria-labelledby="calc-title" class="calc">
@@ -689,7 +690,7 @@ Tempo de revisão humana: registrar em coluna separada.</code>
 <output aria-live="polite" id="effective">1,20 unidade por aceite</output>
 <p class="muted">Inclua tentativas malsucedidas no custo. Esta simulação não consulta preços de serviços.</p>
 </section>
-<section class="lesson" data-inema-topic="modulo-4-1#topico-5" id="topico-5">
+<section class="lesson" data-arckhe-topic="modulo-4-1#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
 <h2>Reduza esforço com um portão de qualidade</h2>
@@ -699,7 +700,7 @@ Tempo de revisão humana: registrar em coluna separada.</code>
 <svg aria-label="Referência aprovada → Reduzir esforço → Reavaliar → Adotar ou voltar" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-1-5-grid" patternunits="userSpaceOnUse" width="24">
-<circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
+<circle cx="2" cy="2" fill="#AA85B1" opacity=".13" r="1"></circle>
 </pattern>
 <filter id="d4-1-5-glow">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
@@ -709,39 +710,39 @@ Tempo de revisão humana: registrar em coluna separada.</code>
 </femerge>
 </filter>
 <marker id="d4-1-5-arrow" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5">
-<path d="M0 0 7 3.5 0 7" fill="#fbbf24"></path>
+<path d="M0 0 7 3.5 0 7" fill="#AA85B1"></path>
 </marker>
 </defs>
 <rect fill="#0f172a" height="200" width="720"></rect>
 <rect fill="url(#d4-1-5-grid)" height="200" width="720"></rect>
-<path d="M170 137 H182 V110 H192" fill="none" marker-end="url(#d4-1-5-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M170 137 H182 V110 H192" fill="none" marker-end="url(#d4-1-5-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" filter="url(#d4-1-5-glow)" height="62" rx="10" stroke="#fbbf24" stroke-width="2" width="150" x="20" y="105"></rect>
+<rect fill="#111827" filter="url(#d4-1-5-glow)" height="62" rx="10" stroke="#AA85B1" stroke-width="2" width="150" x="20" y="105"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="95.0" y="141.0">Referência aprovada</text>
 </g>
-<path d="M345 110 H357 V83 H367" fill="none" marker-end="url(#d4-1-5-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M345 110 H357 V83 H367" fill="none" marker-end="url(#d4-1-5-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="195" y="78"></rect>
+<rect fill="#111827" height="62" rx="10" stroke="#697B93" stroke-width="2" width="150" x="195" y="78"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="114.0">Reduzir esforço</text>
 </g>
-<path d="M520 83 H532 V56 H542" fill="none" marker-end="url(#d4-1-5-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M520 83 H532 V56 H542" fill="none" marker-end="url(#d4-1-5-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="370" y="51"></rect>
+<rect fill="#111827" height="62" rx="10" stroke="#697B93" stroke-width="2" width="150" x="370" y="51"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="87.0">Reavaliar</text>
 </g>
 <g>
-<rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="24"></rect>
+<rect fill="#111827" height="62" rx="10" stroke="#697B93" stroke-width="2" width="150" x="545" y="24"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="60.0">Adotar ou voltar</text>
 </g>
 </svg>
 </div>
 <figcaption>Só desça mais um degrau depois de conferir o efeito do degrau anterior.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="arckhe-prose">
 <h3>O que é</h3>
-<p data-inema-block="m4-1-t5-p1" id="m4-1-t5-p1">Depois de encontrar um modelo adequado, experimente reduzir o esforço, quando esse controle existir. A decisão depende da qualidade observada, do tempo e do consumo. Mais esforço não é garantia de melhor resultado em toda tarefa.</p>
+<p data-arckhe-block="m4-1-t5-p1" id="m4-1-t5-p1">Depois de encontrar um modelo adequado, experimente reduzir o esforço, quando esse controle existir. A decisão depende da qualidade observada, do tempo e do consumo. Mais esforço não é garantia de melhor resultado em toda tarefa.</p>
 <h3>Por que aprender</h3>
-<p data-inema-block="m4-1-t5-p2" id="m4-1-t5-p2">Uma skill com regras claras e script de cálculo pode precisar de menos deliberação do que uma revisão visual complexa. O portão de qualidade impede que a economia remova justamente a checagem que evita erros.</p>
+<p data-arckhe-block="m4-1-t5-p2" id="m4-1-t5-p2">Uma skill com regras claras e script de cálculo pode precisar de menos deliberação do que uma revisão visual complexa. O portão de qualidade impede que a economia remova justamente a checagem que evita erros.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -794,14 +795,14 @@ Falhou? Voltar à referência ou investigar a skill.</code>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-arckhe-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como lido</span>
+<span data-arckhe-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
+<button aria-pressed="false" data-arckhe-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-4-1#topico-6" id="topico-6">
+<section class="lesson" data-arckhe-topic="modulo-4-1#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
 <h2>Registre uma decisão que pode ser revista</h2>
@@ -811,7 +812,7 @@ Falhou? Voltar à referência ou investigar a skill.</code>
 <svg aria-label="Resultados → Escolha → Limitações → Reavaliar quando mudar" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-1-6-grid" patternunits="userSpaceOnUse" width="24">
-<circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
+<circle cx="2" cy="2" fill="#AA85B1" opacity=".13" r="1"></circle>
 </pattern>
 <filter id="d4-1-6-glow">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
@@ -821,29 +822,29 @@ Falhou? Voltar à referência ou investigar a skill.</code>
 </femerge>
 </filter>
 <marker id="d4-1-6-arrow" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5">
-<path d="M0 0 7 3.5 0 7" fill="#fbbf24"></path>
+<path d="M0 0 7 3.5 0 7" fill="#AA85B1"></path>
 </marker>
 </defs>
 <rect fill="#0f172a" height="200" width="720"></rect>
 <rect fill="url(#d4-1-6-grid)" height="200" width="720"></rect>
-<path d="M280 54 H414" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
-<path d="M540 87 V110" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
-<path d="M420 148 H287" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
-<path d="M160 116 V92" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M280 54 H414" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M540 87 V110" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M420 148 H287" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M160 116 V92" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" filter="url(#d4-1-6-glow)" height="64" rx="10" stroke="#fbbf24" stroke-width="2" width="240" x="40" y="22"></rect>
+<rect fill="#111827" filter="url(#d4-1-6-glow)" height="64" rx="10" stroke="#AA85B1" stroke-width="2" width="240" x="40" y="22"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="160.0" y="59.0">Resultados</text>
 </g>
 <g>
-<rect fill="#111827" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="240" x="420" y="22"></rect>
+<rect fill="#111827" height="64" rx="10" stroke="#697B93" stroke-width="2" width="240" x="420" y="22"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="540.0" y="59.0">Escolha</text>
 </g>
 <g>
-<rect fill="#111827" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="240" x="420" y="116"></rect>
+<rect fill="#111827" height="64" rx="10" stroke="#697B93" stroke-width="2" width="240" x="420" y="116"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="540.0" y="153.0">Limitações</text>
 </g>
 <g>
-<rect fill="#111827" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="240" x="40" y="116"></rect>
+<rect fill="#111827" height="64" rx="10" stroke="#697B93" stroke-width="2" width="240" x="40" y="116"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="160.0" y="144.0">Reavaliar quando</text>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="160.0" y="163.0">mudar</text>
 </g>
@@ -851,11 +852,11 @@ Falhou? Voltar à referência ou investigar a skill.</code>
 </div>
 <figcaption>Uma boa decisão continua compreensível quando outra pessoa precisa revisá-la.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="arckhe-prose">
 <h3>O que é</h3>
-<p data-inema-block="m4-1-t6-p1" id="m4-1-t6-p1">O resultado do experimento deve dizer qual configuração foi escolhida, por quê, em quais casos e com quais limites. Inclua uma data de revisão ou eventos que justificam repetir a comparação: nova ferramenta, modelo, tipo de entrada ou mudança de contrato.</p>
+<p data-arckhe-block="m4-1-t6-p1" id="m4-1-t6-p1">O resultado do experimento deve dizer qual configuração foi escolhida, por quê, em quais casos e com quais limites. Inclua uma data de revisão ou eventos que justificam repetir a comparação: nova ferramenta, modelo, tipo de entrada ou mudança de contrato.</p>
 <h3>Por que aprender</h3>
-<p data-inema-block="m4-1-t6-p2" id="m4-1-t6-p2">Otimização é uma decisão situada. Uma atualização pode alterar comportamento ou disponibilidade. Guardar a evidência permite revisar a escolha sem começar de opiniões vagas ou da lembrança do melhor exemplo.</p>
+<p data-arckhe-block="m4-1-t6-p2" id="m4-1-t6-p2">Otimização é uma decisão situada. Uma atualização pode alterar comportamento ou disponibilidade. Guardar a evidência permite revisar a escolha sem começar de opiniões vagas ou da lembrança do melhor exemplo.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -899,23 +900,23 @@ Reavaliar: mudança de modelo, rubrica ou entrada.</code>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-arckhe-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como lido</span>
+<span data-arckhe-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
+<button aria-pressed="false" data-arckhe-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="quiz" data-inema-check="q-4-1">
+<section class="quiz" data-arckhe-check="q-4-1">
 <span class="eyebrow">CHECAGEM SEM BLOQUEIO</span>
 <h2>Confira seu entendimento</h2>
 <p>Qual número ajuda mais a escolher uma configuração econômica?</p>
 <div class="quiz-options">
-<button data-inema-check-option="0">Preço nominal isolado.</button>
-<button data-inema-check-option="1">Custo total dividido pelas entregas aceitas, com qualidade mínima atendida.</button>
-<button data-inema-check-option="2">Tempo da única execução mais rápida.</button>
+<button data-arckhe-check-option="0">Preço nominal isolado.</button>
+<button data-arckhe-check-option="1">Custo total dividido pelas entregas aceitas, com qualidade mínima atendida.</button>
+<button data-arckhe-check-option="2">Tempo da única execução mais rápida.</button>
 </div>
-<div aria-live="polite" data-inema-check-feedback="" role="status">
+<div aria-live="polite" data-arckhe-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">
@@ -940,7 +941,7 @@ Reavaliar: mudança de modelo, rubrica ou entrada.</code>
 <p class="muted">Referência deste módulo: transcrição fornecida e <a href="../../index.html#fontes">fontes e notas técnicas do curso</a>.</p>
 </main>
 <footer>
-<div class="wrap">Agent Skills · INEMA.CLUB · v1.1.0 · Curso em português<br/>Material educativo autoral baseado na referência indicada. Progresso salvo neste navegador; exporte uma cópia em Minha jornada.<br/>
+<div class="wrap">Agent Skills · ARCKHé AI · v1.1.0 · Curso em português<br/>Material educativo autoral baseado na referência indicada. Progresso salvo neste navegador; exporte uma cópia em Minha jornada.<br/>
 <a href="../../index.html#fontes">Referências e critérios editoriais</a> · <a download="" href="../../materiais/kit-agent-skills.zip">Baixar kit de prática</a>
 </div>
 </footer>

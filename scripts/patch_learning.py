@@ -3,7 +3,7 @@ p=Path('assets/learn.js');s=p.read_text()
 if 'function navigateToCourseAnchor' in s:
     raise SystemExit('Correções já presentes; nenhuma alteração necessária.')
 s=s.replace("var main = document.querySelector('main') || document.body;",'var main = document.body;')
-s=s.replace("    main.addEventListener('click', onMainClick);", "    main.addEventListener('click', onMainClick);\n    var themeButton = document.getElementById('theme-toggle');\n    if (themeButton) themeButton.addEventListener('click', function () { setPref('theme', document.documentElement.classList.contains('dark') ? 'claro' : 'inema-dark'); });")
+s=s.replace("    main.addEventListener('click', onMainClick);", "    main.addEventListener('click', onMainClick);\n    var themeButton = document.getElementById('theme-toggle');\n    if (themeButton) themeButton.addEventListener('click', function () { setPref('theme', document.documentElement.classList.contains('dark') ? 'claro' : 'arckhe-dark'); });")
 # Resolve cross-page destinations from the trusted course manifest, not imported URLs.
 helper='''  function navigateToCourseAnchor(anchor, blockId) {
     var match = String(anchor || '').match(/^modulo-(\\d+-\\d+)#(topico-\\d+)$/);
@@ -68,4 +68,4 @@ s=s.replace("    rawRemove(key('meta'));", "    rawRemove(key('meta'));\n    raw
 p.write_text(s)
 p=Path('scripts/verify.mjs');s=p.read_text().replace('chromium-1243/chrome-linux64/chrome','chromium-1234/chrome-linux/chrome');p.write_text(s)
 # notes link targets need ids as well as data attributes
-p=Path('scripts/build_course.py');s=p.read_text().replace('data-inema-block="{bid}-p1"','id="{bid}-p1" data-inema-block="{bid}-p1"').replace('data-inema-block="{bid}-p2"','id="{bid}-p2" data-inema-block="{bid}-p2"');p.write_text(s)
+p=Path('scripts/build_course.py');s=p.read_text().replace('data-arckhe-block="{bid}-p1"','id="{bid}-p1" data-arckhe-block="{bid}-p1"').replace('data-arckhe-block="{bid}-p2"','id="{bid}-p2" data-arckhe-block="{bid}-p2"');p.write_text(s)

@@ -1,15 +1,16 @@
 <!DOCTYPE html>
 <html class="dark" lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <script>
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'arckhe-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('inema.prefs');
+      var raw = localStorage.getItem('arckhe.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -19,19 +20,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'inema-dark';
+        else if (legacy === 'dark') p.theme = 'arckhe-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'arckhe-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['inema-dark'];
+    var t = THEMES[p.theme] || THEMES['arckhe-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -48,7 +49,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--inema-font-scale', (scale / 100).toString());
+    s.setProperty('--arckhe-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -76,16 +77,16 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Construye una skill con un trabajo claro | Agent Skills · INEMA</title>
-<meta content="Curso completo de habilidades en Codex: ingeniería inversa, gatillos, libertad, verificación, costo y mejora continua. Formato INEMA v2." name="description"/>
-<meta content="agent-skills-codex-es" name="inema-course"/>
+<title>Construye una skill con un trabajo claro | Agent Skills · ARCKHé AI</title>
+<meta content="Curso completo de habilidades en Codex: ingeniería inversa, gatillos, libertad, verificación, costo y mejora continua. Formato ARCKHé AI v2." name="description"/>
+<meta content="agent-skills-codex-es" name="arckhe-course"/>
 <meta content="../../" name="course-root"/>
-<script data-inema-manifest="" type="application/json">{"course": "agent-skills-codex-es", "tracks": [{"n": "1", "title": "Fundamentos", "modules": [{"id": "1-1", "title": "Entiende qué enseña una skill", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Empieza por el resultado aprobado", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Construcción", "modules": [{"id": "2-1", "title": "Construye una skill con un trabajo claro", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Ajusta la libertad del agente", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Verificación", "modules": [{"id": "3-1", "title": "Verifica con evidencias", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Haz una revisión visual de verdad", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "Evolución", "modules": [{"id": "4-1", "title": "Compara calidad, costo y esfuerzo", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Evoluciona y entrega tu primera skill", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-arckhe-manifest="" type="application/json">{"course": "agent-skills-codex-es", "tracks": [{"n": "1", "title": "Fundamentos", "modules": [{"id": "1-1", "title": "Entiende qué enseña una skill", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Empieza por el resultado aprobado", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Construcción", "modules": [{"id": "2-1", "title": "Construye una skill con un trabajo claro", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Ajusta la libertad del agente", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Verificación", "modules": [{"id": "3-1", "title": "Verifica con evidencias", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Haz una revisión visual de verdad", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "Evolución", "modules": [{"id": "4-1", "title": "Compara calidad, costo y esfuerzo", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Evoluciona y entrega tu primera skill", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <link href="../../assets/patches.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/agent-skills/curso/trilha2/modulo-2-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/agent-skills/en/curso/trilha2/modulo-2-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/agent-skills/es/curso/trilha2/modulo-2-1.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/agent-skills/curso/trilha2/modulo-2-1.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/agent-skills/es/curso/trilha2/modulo-2-1.html" rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #38bdf8;outline-offset:4px}body{padding-bottom:75px}</style></head>
+<link href="https://linnoff88-dev.github.io/arckhe-agent-skills/agent-skills/curso/trilha2/modulo-2-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agent-skills/agent-skills/en/curso/trilha2/modulo-2-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agent-skills/agent-skills/es/curso/trilha2/modulo-2-1.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agent-skills/agent-skills/curso/trilha2/modulo-2-1.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agent-skills/agent-skills/es/curso/trilha2/modulo-2-1.html" rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #697B93;outline-offset:4px}body{padding-bottom:75px}</style></head>
 <body class="track-2">
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <nav aria-label="Navegación principal" class="site-nav">
@@ -96,7 +97,7 @@
 </svg>
 <span class="brand-name">AGENT SKILLS</span>
 </a>
-<a class="text-sky-400" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400" href="https://linnoff88-dev.github.io/arckhe-agent-skills/" rel="noopener" target="_blank">ARCKHé AI</a>
 <div class="nav-links">
 <a class="" href="../../curso/trilha1/index.html">
 <span class="nav-full">Fundamentos</span>
@@ -125,61 +126,61 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-inema-journey-open="">Mi recorrido</button>
+<button data-arckhe-journey-open="">Mi recorrido</button>
 <button data-course-resume="">Continuar leyendo</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-inema-appearance-toggle="#appearance">Apariencia</button>
-<div class="inema-appearance-pop" data-inema-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-arckhe-appearance-toggle="#appearance">Apariencia</button>
+<div class="arckhe-appearance-pop" data-arckhe-appearance="" data-open="false" id="appearance">
 <h3>Tema</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-theme="inema-dark">Oscuro</button>
-<button aria-pressed="false" data-inema-set-theme="claro">Claro</button>
-<button aria-pressed="false" data-inema-set-theme="sepia">Sepia</button>
-<button aria-pressed="false" data-inema-set-theme="foco">Enfoque</button>
-<button aria-pressed="false" data-inema-set-theme="contraste">Alto contraste</button>
+<div class="arckhe-segment">
+<button aria-pressed="false" data-arckhe-set-theme="arckhe-dark">Oscuro</button>
+<button aria-pressed="false" data-arckhe-set-theme="claro">Claro</button>
+<button aria-pressed="false" data-arckhe-set-theme="sepia">Sepia</button>
+<button aria-pressed="false" data-arckhe-set-theme="foco">Enfoque</button>
+<button aria-pressed="false" data-arckhe-set-theme="contraste">Alto contraste</button>
 </div>
 <h3>Fuente</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-font="inter">Inter / sistema</button>
-<button aria-pressed="false" data-inema-set-font="system">Sistema</button>
-<button aria-pressed="false" data-inema-set-font="leitura">Lectura</button>
+<div class="arckhe-segment">
+<button aria-pressed="false" data-arckhe-set-font="inter">Inter / sistema</button>
+<button aria-pressed="false" data-arckhe-set-font="system">Sistema</button>
+<button aria-pressed="false" data-arckhe-set-font="leitura">Lectura</button>
 </div>
 <h3>Tamaño</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-inema-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-inema-set-fontscale="125">125%</button>
+<div class="arckhe-segment">
+<button aria-pressed="false" data-arckhe-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-arckhe-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-arckhe-set-fontscale="125">125%</button>
 </div>
 <h3>Ancho de texto</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-linewidth="60">Estrecha</button>
-<button aria-pressed="false" data-inema-set-linewidth="68">Media</button>
-<button aria-pressed="false" data-inema-set-linewidth="75">Ancha</button>
+<div class="arckhe-segment">
+<button aria-pressed="false" data-arckhe-set-linewidth="60">Estrecha</button>
+<button aria-pressed="false" data-arckhe-set-linewidth="68">Media</button>
+<button aria-pressed="false" data-arckhe-set-linewidth="75">Ancha</button>
 </div>
 <h3>Interlineado</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-leading="1.45">Compacta</button>
-<button aria-pressed="false" data-inema-set-leading="1.7">Cómoda</button>
+<div class="arckhe-segment">
+<button aria-pressed="false" data-arckhe-set-leading="1.45">Compacta</button>
+<button aria-pressed="false" data-arckhe-set-leading="1.7">Cómoda</button>
 </div>
 <h3>Acento de los controles</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-accent="emerald">Verde</button>
-<button aria-pressed="false" data-inema-set-accent="blue">Azul</button>
-<button aria-pressed="false" data-inema-set-accent="purple">Púrpura</button>
-<button aria-pressed="false" data-inema-set-accent="amber">Ámbar</button>
-<button aria-pressed="false" data-inema-set-accent="teal">Turquesa</button>
-<button aria-pressed="false" data-inema-set-accent="rose">Rosa</button>
+<div class="arckhe-segment">
+<button aria-pressed="false" data-arckhe-set-accent="emerald">Verde</button>
+<button aria-pressed="false" data-arckhe-set-accent="blue">Azul</button>
+<button aria-pressed="false" data-arckhe-set-accent="purple">Púrpura</button>
+<button aria-pressed="false" data-arckhe-set-accent="amber">Ámbar</button>
+<button aria-pressed="false" data-arckhe-set-accent="teal">Turquesa</button>
+<button aria-pressed="false" data-arckhe-set-accent="rose">Rosa</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="curso" role="progressbar">
+<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-arckhe-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-arckhe-meter-frac="">0 de 0</span>
+<span data-arckhe-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="arckhe-bar">
+<div data-arckhe-meter-fill="">
 </div>
 </div>
 </div>
@@ -216,9 +217,9 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="Índice del módulo" class="toc" data-inema-toc="">
+<aside aria-label="Índice del módulo" class="toc" data-arckhe-toc="">
 <h2>En este módulo</h2>
-<span data-inema-section-counter="">Sección 1 de 6</span>
+<span data-arckhe-section-counter="">Sección 1 de 6</span>
 <ol>
 <li>
 <a href="#topico-1">1. Divide una función en tareas verificables</a>
@@ -239,20 +240,20 @@
 <a href="#topico-6">6. Ejecuta la primera versión y registra el accionamiento</a>
 </li>
 </ol>
-<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="modulo:2-1" role="progressbar">
+<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-arckhe-meter="modulo:2-1" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-arckhe-meter-frac="">0 de 0</span>
+<span data-arckhe-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="arckhe-bar">
+<div data-arckhe-meter-fill="">
 </div>
 </div>
 </div>
 <p class="muted">Selecciona un fragmento de las explicaciones para resaltarlo o tomar notas.</p>
 </aside>
-<article class="lesson-content" data-inema-module="2-1" data-inema-track="2">
-<section class="lesson" data-inema-topic="modulo-2-1#topico-1" id="topico-1">
+<article class="lesson-content" data-arckhe-module="2-1" data-arckhe-track="2">
+<section class="lesson" data-arckhe-topic="modulo-2-1#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
 <h2>Divide una función en tareas verificables</h2>
@@ -285,26 +286,26 @@
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="122.5" y="105.0">Marketing</text>
 </g>
 <g>
-<rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="10"></rect>
+<rect fill="#111827" height="48" rx="10" stroke="#697B93" stroke-width="2" width="325" x="370" y="10"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="39.0">Contenido</text>
 </g>
 <g>
-<rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="76"></rect>
+<rect fill="#111827" height="48" rx="10" stroke="#697B93" stroke-width="2" width="325" x="370" y="76"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="105.0">Video → artículo</text>
 </g>
 <g>
-<rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="142"></rect>
+<rect fill="#111827" height="48" rx="10" stroke="#697B93" stroke-width="2" width="325" x="370" y="142"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="171.0">Borrador revisado</text>
 </g>
 </svg>
 </div>
 <figcaption>Baja por el árbol hasta encontrar una entrega que pueda aceptar un visto bueno propio.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="arckhe-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m2-1-t1-p1" id="m2-1-t1-p1">Una función como marketing se divide en procesos, y cada proceso en entregas menores. Producir un artículo a partir de un video es una entrega; administrar todo el marketing no lo es. Use el árbol del video como herramienta para encontrar las hojas que tienen un comienzo y un final.</p>
+<p data-arckhe-block="m2-1-t1-p1" id="m2-1-t1-p1">Una función como marketing se divide en procesos, y cada proceso en entregas menores. Producir un artículo a partir de un video es una entrega; administrar todo el marketing no lo es. Use el árbol del video como herramienta para encontrar las hojas que tienen un comienzo y un final.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m2-1-t1-p2" id="m2-1-t1-p2">Cuando una skill hace investigación, creación, publicación y análisis financiero, una falla se vuelve difícil de localizar. Separar responsabilidades permite probar cada parte y encadenarlas después, con entradas y salidas explícitas.</p>
+<p data-arckhe-block="m2-1-t1-p2" id="m2-1-t1-p2">Cuando una skill hace investigación, creación, publicación y análisis financiero, una falla se vuelve difícil de localizar. Separar responsabilidades permite probar cada parte y encadenarlas después, con entradas y salidas explícitas.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -351,14 +352,14 @@
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-arckhe-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-arckhe-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-arckhe-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-1#topico-2" id="topico-2">
+<section class="lesson" data-arckhe-topic="modulo-2-1#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
 <h2>Conoce el archivo que guarda el procedimiento</h2>
@@ -390,27 +391,27 @@
 </g>
 <path d="M354 91 H367 V117 H372" fill="none" marker-end="url(#d2-1-2-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="200" y="51"></rect>
+<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="200" y="51"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="275.0" y="92.0">Metadatos YAML</text>
 </g>
 <path d="M529 117 H542 V143 H547" fill="none" marker-end="url(#d2-1-2-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="375" y="77"></rect>
+<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="375" y="77"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="450.0" y="118.0">Instrucciones</text>
 </g>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="550" y="103"></rect>
+<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="550" y="103"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="625.0" y="144.0">Recursos opcionales</text>
 </g>
 </svg>
 </div>
 <figcaption>El encabezado ayuda a encontrar el procedimiento; el cuerpo explica cómo ejecutarlo.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="arckhe-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m2-1-t2-p1" id="m2-1-t2-p1">El nombre correcto es SKILL.md, respetando la capitalización. Empieza con metadatos YAML entre líneas de tres guiones y continúa con instrucciones Markdown. Los campos name y description identifican la skill y su situación de uso.</p>
+<p data-arckhe-block="m2-1-t2-p1" id="m2-1-t2-p1">El nombre correcto es SKILL.md, respetando la capitalización. Empieza con metadatos YAML entre líneas de tres guiones y continúa con instrucciones Markdown. Los campos name y description identifican la skill y su situación de uso.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m2-1-t2-p2" id="m2-1-t2-p2">Un error en el encabezado puede impedir el descubrimiento o perjudicar la selección. Mantenga el primer ejemplo mínimo y legible. Los campos extra vistos en otras herramientas no deben tratarse como obligatorios en Codex.</p>
+<p data-arckhe-block="m2-1-t2-p2" id="m2-1-t2-p2">Un error en el encabezado puede impedir el descubrimiento o perjudicar la selección. Mantenga el primer ejemplo mínimo y legible. Los campos extra vistos en otras herramientas no deben tratarse como obligatorios en Codex.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -468,14 +469,14 @@ description: Convierte CSV de ventas en reporte semanal local. Úsalo al pedir t
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-arckhe-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-arckhe-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-arckhe-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-1#topico-3" id="topico-3">
+<section class="lesson" data-arckhe-topic="modulo-2-1#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
 <h2>Elige el alcance de la instalación</h2>
@@ -508,26 +509,26 @@ description: Convierte CSV de ventas en reporte semanal local. Úsalo al pedir t
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="122.5" y="105.0">Proyecto</text>
 </g>
 <g>
-<rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="10"></rect>
+<rect fill="#111827" height="48" rx="10" stroke="#697B93" stroke-width="2" width="325" x="370" y="10"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="39.0">.agents/skills</text>
 </g>
 <g>
-<rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="76"></rect>
+<rect fill="#111827" height="48" rx="10" stroke="#697B93" stroke-width="2" width="325" x="370" y="76"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="105.0">relatorio-semanal</text>
 </g>
 <g>
-<rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="142"></rect>
+<rect fill="#111827" height="48" rx="10" stroke="#697B93" stroke-width="2" width="325" x="370" y="142"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="171.0">SKILL.md</text>
 </g>
 </svg>
 </div>
 <figcaption>Este camino es relativo a la raíz de tu laboratorio; la carpeta oculta empieza con un punto.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="arckhe-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m2-1-t3-p1" id="m2-1-t3-p1">Para este laboratorio, coloque la carpeta de la skill en .agents/skills dentro del proyecto. Las skills de usuario pueden quedar en ~/.agents/skills. El alcance del proyecto acompaña ese trabajo; el alcance de usuario pone el procedimiento a disposición en otros proyectos.</p>
+<p data-arckhe-block="m2-1-t3-p1" id="m2-1-t3-p1">Para este laboratorio, coloque la carpeta de la skill en .agents/skills dentro del proyecto. Las skills de usuario pueden quedar en ~/.agents/skills. El alcance del proyecto acompaña ese trabajo; el alcance de usuario pone el procedimiento a disposición en otros proyectos.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m2-1-t3-p2" id="m2-1-t3-p2">Una skill específica de un cliente puede causar confusión si se instala globalmente con un gatillo genérico. Evite copias independientes con el mismo nombre: con el tiempo, deja de saber qué versión se está ejecutando.</p>
+<p data-arckhe-block="m2-1-t3-p2" id="m2-1-t3-p2">Una skill específica de un cliente puede causar confusión si se instala globalmente con un gatillo genérico. Evite copias independientes con el mismo nombre: con el tiempo, deja de saber qué versión se está ejecutando.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -574,14 +575,14 @@ description: Convierte CSV de ventas en reporte semanal local. Úsalo al pedir t
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-arckhe-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-arckhe-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-arckhe-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-1#topico-4" id="topico-4">
+<section class="lesson" data-arckhe-topic="modulo-2-1#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
 <h2>Escribe gatillos y también no gatillos</h2>
@@ -613,27 +614,27 @@ description: Convierte CSV de ventas en reporte semanal local. Úsalo al pedir t
 </g>
 <path d="M350 100 H368" fill="none" marker-end="url(#d2-1-4-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="195" y="63"></rect>
+<rect fill="#111827" height="74" rx="10" stroke="#697B93" stroke-width="2" width="150" x="195" y="63"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="105.0">¿El alcance coincide?</text>
 </g>
 <path d="M525 100 H543" fill="none" marker-end="url(#d2-1-4-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="370" y="63"></rect>
+<rect fill="#111827" height="74" rx="10" stroke="#697B93" stroke-width="2" width="150" x="370" y="63"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="105.0">Seleccionar</text>
 </g>
 <g>
-<rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="63"></rect>
+<rect fill="#111827" height="74" rx="10" stroke="#697B93" stroke-width="2" width="150" x="545" y="63"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="105.0">Leer instrucciones</text>
 </g>
 </svg>
 </div>
 <figcaption>Un gatillo es una decisión de enrutamiento; no es una búsqueda ciega por una palabra.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="arckhe-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m2-1-t4-p1" id="m2-1-t4-p1">La descripción debe responder cuándo usar la skill. Un gatillo explícito es pedirle a la skill por su nombre; uno implícito es describir una tarea compatible. En Codex CLI o extensión, la documentación presenta /skills y la mención con $ para selección explícita.</p>
+<p data-arckhe-block="m2-1-t4-p1" id="m2-1-t4-p1">La descripción debe responder cuándo usar la skill. Un gatillo explícito es pedirle a la skill por su nombre; uno implícito es describir una tarea compatible. En Codex CLI o extensión, la documentación presenta /skills y la mención con $ para selección explícita.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m2-1-t4-p2" id="m2-1-t4-p2">Frases amplias como “siempre que hable de un informe” capturan tareas de más. Pruebe pedidos que deberían activar y pedidos cercanos que no deberían. La ausencia de una prueba negativa oculta colisiones con otras skills.</p>
+<p data-arckhe-block="m2-1-t4-p2" id="m2-1-t4-p2">Frases amplias como “siempre que hable de un informe” capturan tareas de más. Pruebe pedidos que deberían activar y pedidos cercanos que no deberían. La ausencia de una prueba negativa oculta colisiones con otras skills.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -679,14 +680,14 @@ EXPLÍCITO: “Usa $relatorio-semanal en este archivo.”</code>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-arckhe-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-arckhe-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-arckhe-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-1#topico-5" id="topico-5">
+<section class="lesson" data-arckhe-topic="modulo-2-1#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
 <h2>Distribuye instrucciones, referencias y scripts</h2>
@@ -718,28 +719,28 @@ EXPLÍCITO: “Usa $relatorio-semanal en este archivo.”</code>
 </g>
 <path d="M354 91 H367 V117 H372" fill="none" marker-end="url(#d2-1-5-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="200" y="51"></rect>
+<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="200" y="51"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="275.0" y="92.0">Leer el procedimiento</text>
 </g>
 <path d="M529 117 H542 V143 H547" fill="none" marker-end="url(#d2-1-5-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="375" y="77"></rect>
+<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="375" y="77"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="450.0" y="109.0">Consultar el</text>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="450.0" y="128.0">necesario</text>
 </g>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="550" y="103"></rect>
+<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="550" y="103"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="625.0" y="144.0">Ejecutar</text>
 </g>
 </svg>
 </div>
 <figcaption>La carga progresiva preserva el enfoque: cada recurso entra cuando tiene una función en el trabajo.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="arckhe-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m2-1-t5-p1" id="m2-1-t5-p1">Deje en SKILL.md el camino principal y las condiciones para consultar material adicional. Una referencia puede guardar la rúbrica editorial; un script puede calcular valores. El agente no necesita cargar todos los ejemplos largos para descubrir el propósito de la skill.</p>
+<p data-arckhe-block="m2-1-t5-p1" id="m2-1-t5-p1">Deje en SKILL.md el camino principal y las condiciones para consultar material adicional. Una referencia puede guardar la rúbrica editorial; un script puede calcular valores. El agente no necesita cargar todos los ejemplos largos para descubrir el propósito de la skill.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m2-1-t5-p2" id="m2-1-t5-p2">Esta organización reduce la repetición y hace el mantenimiento más preciso. La descripción no debe convertirse en un manual entero. Al mismo tiempo, ocultar una regla esencial en un archivo que nunca se menciona impide que se aplique.</p>
+<p data-arckhe-block="m2-1-t5-p2" id="m2-1-t5-p2">Esta organización reduce la repetición y hace el mantenimiento más preciso. La descripción no debe convertirse en un manual entero. Al mismo tiempo, ocultar una regla esencial en un archivo que nunca se menciona impide que se aplique.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -792,14 +793,14 @@ Si la entrada es inválida, informa el mensaje del validador.”</code>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-arckhe-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-arckhe-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-arckhe-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-1#topico-6" id="topico-6">
+<section class="lesson" data-arckhe-topic="modulo-2-1#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
 <h2>Ejecuta la primera versión y registra el disparo</h2>
@@ -831,27 +832,27 @@ Si la entrada es inválida, informa el mensaje del validador.”</code>
 </g>
 <path d="M345 110 H357 V83 H367" fill="none" marker-end="url(#d2-1-6-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="195" y="78"></rect>
+<rect fill="#111827" height="62" rx="10" stroke="#697B93" stroke-width="2" width="150" x="195" y="78"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="114.0">Enrutamiento</text>
 </g>
 <path d="M520 83 H532 V56 H542" fill="none" marker-end="url(#d2-1-6-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="370" y="51"></rect>
+<rect fill="#111827" height="62" rx="10" stroke="#697B93" stroke-width="2" width="150" x="370" y="51"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="87.0">Ejecución</text>
 </g>
 <g>
-<rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="24"></rect>
+<rect fill="#111827" height="62" rx="10" stroke="#697B93" stroke-width="2" width="150" x="545" y="24"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="60.0">Aceptar</text>
 </g>
 </svg>
 </div>
 <figcaption>Investiga en este orden: una falla anterior puede explicar todas las posteriores.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="arckhe-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m2-1-t6-p1" id="m2-1-t6-p1">Abra el proyecto en Codex, pida la tarea con el archivo de ejemplo y verifique qué procedimiento se usó. Si la skill no aparece, revise ruta, nombre, encabezado y descripción. La documentación recomienda reiniciar si una actualización no se detecta.</p>
+<p data-arckhe-block="m2-1-t6-p1" id="m2-1-t6-p1">Abra el proyecto en Codex, pida la tarea con el archivo de ejemplo y verifique qué procedimiento se usó. Si la skill no aparece, revise ruta, nombre, encabezado y descripción. La documentación recomienda reiniciar si una actualización no se detecta.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m2-1-t6-p2" id="m2-1-t6-p2">Hay diferencia entre no descubrir la skill y ejecutarla mal. Diagnosticar la fase evita reescribir todo el contenido por un archivo en el lugar incorrecto. Registre pedido, skill seleccionada y artefactos producidos.</p>
+<p data-arckhe-block="m2-1-t6-p2" id="m2-1-t6-p2">Hay diferencia entre no descubrir la skill y ejecutarla mal. Diagnosticar la fase evita reescribir todo el contenido por un archivo en el lugar incorrecto. Registre pedido, skill seleccionada y artefactos producidos.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -895,23 +896,23 @@ Informa las pruebas ejecutadas y las limitaciones observadas.</code>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-arckhe-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-arckhe-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-arckhe-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="quiz" data-inema-check="q-2-1">
+<section class="quiz" data-arckhe-check="q-2-1">
 <span class="eyebrow">VERIFICACIÓN SIN BLOQUEO</span>
 <h2>Verifique su comprensión</h2>
 <p>¿Qué descripción delimita mejor la skill?</p>
 <div class="quiz-options">
-<button data-inema-check-option="0">Ayuda en tareas de oficina.</button>
-<button data-inema-check-option="1">Usa para todo lo que involucre números.</button>
-<button data-inema-check-option="2">Convierte CSV de ventas en reporte semanal local; no actualiza CRM.</button>
+<button data-arckhe-check-option="0">Ayuda en tareas de oficina.</button>
+<button data-arckhe-check-option="1">Usa para todo lo que involucre números.</button>
+<button data-arckhe-check-option="2">Convierte CSV de ventas en reporte semanal local; no actualiza CRM.</button>
 </div>
-<div aria-live="polite" data-inema-check-feedback="" role="status">
+<div aria-live="polite" data-arckhe-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">
@@ -936,7 +937,7 @@ Informa las pruebas ejecutadas y las limitaciones observadas.</code>
 <p class="muted">Referencia de este módulo: transcripción proporcionada y <a href="../../index.html#fontes">fuentes y notas técnicas del curso</a>.</p>
 </main>
 <footer>
-<div class="wrap">Agent Skills · INEMA.CLUB · v1.1.0 · Curso en portugués<br/>Material educativo original basado en la referencia indicada. Progreso guardado en este navegador; exporte una copia en Mi recorrido.<br/>
+<div class="wrap">Agent Skills · ARCKHé AI · v1.1.0 · Curso en portugués<br/>Material educativo original basado en la referencia indicada. Progreso guardado en este navegador; exporte una copia en Mi recorrido.<br/>
 <a href="../../index.html#fontes">Referencias y criterios editoriales</a> · <a download="" href="../../materiais/kit-agent-skills.zip">Descargar kit de práctica</a>
 </div>
 </footer>

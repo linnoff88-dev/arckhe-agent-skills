@@ -8,6 +8,6 @@
 
 ## 1.0.0 — 2026-09-21
 - Curso inicial: quatro trilhas, oito módulos, 48 tópicos e 53 diagramas.
-- Camada INEMA v2, quizzes, exemplos copiáveis e simulador de custo.
+- Camada ARCKHé AI v2, quizzes, exemplos copiáveis e simulador de custo.
 - Kit prático com dados sintéticos, skill de exemplo e testes Python.
 - Verificação de navegação, armazenamento, aparência, mobile e arquivos offline.

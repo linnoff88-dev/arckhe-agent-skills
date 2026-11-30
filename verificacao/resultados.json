@@ -158,12 +158,12 @@
   "topics": 48,
   "contrast": [
     {
-      "theme": "inema-dark",
+      "theme": "arckhe-dark",
       "key": "text",
       "ratio": 14.21370226439167
     },
     {
-      "theme": "inema-dark",
+      "theme": "arckhe-dark",
       "key": "muted",
       "ratio": 9.073664171316018
     },

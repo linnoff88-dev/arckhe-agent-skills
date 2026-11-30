@@ -1,4 +1,4 @@
-# Agent Skills · Codex — INEMA v2
+# Agent Skills · Codex — ARCKHé AI v2
 
 Curso completo em português, inglês e espanhol baseado nos seis passos da transcrição fornecida de [Como Desenvolver Habilidades em Codex Melhor que 99% das Pessoas](https://www.youtube.com/watch?v=9KOtMsZ9I28).
 
@@ -49,7 +49,7 @@ O navegador de teste pode ser indicado por `CHROMIUM_PATH`. Sem override, o test
 ## Verificação
 38 checagens de navegador passaram, 394 referências locais conferidas no PT e 13 testes do laboratório passaram. Inclui abertura `file://`, leitura sem JS, storage bloqueado, responsive desktop/mobile, notas persistentes, temas, quiz, retomada por navegação real e validação de importação. Evidências em `verificacao/RELATORIO.md`. A revisão trilíngue conferiu as 39 páginas e 1.182 referências locais; veja `verificacao/i18n/RELATORIO.md`.
 
-O código Python foi executado; o acionamento da skill didática numa sessão separada de Codex é uma atividade do aluno e não foi medido nesta criação. A revisão não é uma certificação completa WCAG. Publicação: GitHub Pages em https://inematds.github.io/agent-skills/. Inglês em `en/`, espanhol em `es/`. O seletor preserva a aula e a âncora; progresso e notas são separados por idioma, preferências visuais são compartilhadas.
+O código Python foi executado; o acionamento da skill didática numa sessão separada de Codex é uma atividade do aluno e não foi medido nesta criação. A revisão não é uma certificação completa WCAG. Publicação: GitHub Pages em https://linnoff88-dev.github.io/arckhe-agent-skills/agent-skills/. Inglês em `en/`, espanhol em `es/`. O seletor preserva a aula e a âncora; progresso e notas são separados por idioma, preferências visuais são compartilhadas.
 
 ## Fontes e versão
 Metodologia: transcrição enviada pelo usuário; o vídeo não foi baixado ou assistido por frames nesta tarefa. Fatos de formato e ativação conferidos em [Build skills](https://learn.chatgpt.com/docs/build-skills) e [Customization](https://learn.chatgpt.com/docs/customization/overview), em 21/09/2026. A promessa “99%” é o título da fonte, não um benchmark do curso. Exemplos de custo são sintéticos.
@@ -58,10 +58,10 @@ Versão **1.1.0**. Formato e assets de base: skill `formato-curso-v2`, com corre
 
 A geração dos idiomas usa BeautifulSoup (`pip install beautifulsoup4`) e dicionários versionados, sem API. `scripts/acquire_locales.py` é uma ferramenta opcional de manutenção com chamadas pagas via OpenRouter e chave carregada em runtime; não é necessário executá-la para estudar ou reconstruir esta versão.
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- arckhe-backlink:v1 -->
+## Mais no ARCKHé AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/281-agent-skills-crie-skills-verificaveis-no-codex/)
-- [Guia: como aprender inteligência artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agent-skills/arckhe-agent-skills/cursos/281-agent-skills-crie-skills-verificaveis-no-codex/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agent-skills/arckhe-agent-skills/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agent-skills/arckhe-agent-skills/cursos/)
+<!-- /arckhe-backlink:v1 -->
