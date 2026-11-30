@@ -116,16 +116,16 @@ html {
   color-scheme: light;
 
   --bg:        #ffffff;
-  --surface:   #f8fafc;   /* slate-50 */
-  --surface-2: #f3f4f6;   /* gray-100 */
+  --surface:   #0a0a14;   /* slate-50 */
+  --surface-2: #1a1a28;   /* gray-100 */
   --text:      #1a1a1a;   /* ~16:1 sobre #fff (AAA) */
-  --text-muted:#6e6e6e;   /* ~4.9:1 sobre #fff (piso AA, mira AAA p/ não-corpo) */
-  --border:    #e2e8f0;   /* slate-200 */
-  --border-strong: #cbd5e1;
+  --text-muted:#6b6880;   /* ~4.9:1 sobre #fff (piso AA, mira AAA p/ não-corpo) */
+  --border:    #3a3a55;   /* slate-200 */
+  --border-strong: #9a97a8;
 
   /* PRIMARY (âmbar) — em claro NÃO serve de TEXTO (1.53:1). Só fill/borda. */
   --primary:      hsl(var(--c-amber-h) var(--c-amber-s) var(--c-amber-l));
-  --primary-ink:  #92400e;  /* amber-800: âmbar quando precisa virar TEXTO em claro */
+  --primary-ink:  #6C67BD;  /* amber-800: âmbar quando precisa virar TEXTO em claro */
   --on-primary:   #1a1a1a;  /* texto sobre fill âmbar (escuro, alto contraste) */
 
   --accent-2:     hsl(var(--c-cyan-h) var(--c-cyan-s) 38%); /* ciano escurecido p/ texto em claro */
@@ -201,7 +201,7 @@ html {
   --bg:        #0a0e14;
   --surface:   #131a24;
   --surface-2: #1e2733;
-  --text:      #f5f7fa;   /* 18.02:1 sobre bg */
+  --text:      #0a0a14;   /* 18.02:1 sobre bg */
   --text-muted:#c7ced6;   /* alto p/ legenda (>=7:1) */
   --border:    #3a4658;   /* bordas VISÍVEIS em todo card/toggle */
   --border-strong: #5b6b82;

@@ -1,6 +1,6 @@
 # Publicação — 2026-09-22
 
-Curso: https://linnoff88-dev.github.io/arckhe-agent-skills/agent-skills/ (PT), /en/ (EN), /es/ (ES).
+Curso: https://linnoff88-dev.github.io/arckhe-agent-skills/ (PT), /en/ (EN), /es/ (ES).
 HTTP 200 confirmado nas três entradas, em três módulos e nos três kits ZIP. Evidência: publicacao.json.
 
 Pushes aceitos:
