@@ -61,7 +61,7 @@ A geração dos idiomas usa BeautifulSoup (`pip install beautifulsoup4`) e dicio
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHé AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agent-skills/cursos/281-agent-skills-crie-skills-verificaveis-no-codex/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agent-skills/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agent-skills/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agent-skills/curso/trilha1/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agent-skills/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agent-skills/)
 <!-- /arckhe-backlink:v1 -->
