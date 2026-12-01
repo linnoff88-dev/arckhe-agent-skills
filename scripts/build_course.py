@@ -17,7 +17,7 @@ def nav(rel,track):
  return f'''<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <nav class="site-nav" aria-label="Navegação principal"><div class="wrap nav-row">
 <a class="brand" href="{rel}index.html" aria-label="Agent Skills, início"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m11 7-8 9 8 9M21 7l8 9-8 9M18 4l-4 24" stroke="currentColor" stroke-width="2.5"/></svg><span class="brand-name">AGENT SKILLS</span></a>
-<a class="text-sky-400" href="https://arckhe.club" target="_blank" rel="noopener">ARCKHé AI</a><div class="nav-links">{links}</div>
+<a class="text-sky-400" href="https://linnoff88-dev.github.io/arckhe-agent-skills" target="_blank" rel="noopener">ARCKHé AI</a><div class="nav-links">{links}</div>
 <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema claro e escuro"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" stroke="currentColor" stroke-width="1.6"/></svg></button></div></nav>
 <div class="wrap studybar"><div class="tools"><button data-arckhe-journey-open>Minha jornada</button><button data-course-resume>Continuar leitura</button>{appearance()}</div>{meter('curso')}</div>'''
 def page(title,body,rel='',track=0,quiz=None):
