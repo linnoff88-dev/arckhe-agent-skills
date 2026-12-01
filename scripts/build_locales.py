@@ -18,7 +18,7 @@ def unit(s,setter,markup=False,markdown=False):
  v=re.sub(r'(?<![\w])(?:[~.]?/)?(?:[\w.-]+/)+[\w.*-]*|\b[\w.-]+\.(?:md|csv|json|py|html|yaml|toml|js|zip)\b|\$[a-z][a-z0-9-]+|\bSKILL\.md\b',mask,v)
  v=html.unescape(v) if markup else v
  if not re.search(r'[A-Za-zÀ-ÿ]',re.sub(r'⟪P\d+⟫','',v)):return
- if v in ['ARCKHÉ AI','ARCKHÉ AI.PRO','ARCKHÉ AI','Laya','Jev','TypeSafe','Python','JSON','HTML','API','GitHub','Claude','Codex']:return
+ if v in ['ARCKHÉ AI','ARCKHÉ AI','ARCKHÉ AI','Laya','Jev','TypeSafe','Python','JSON','HTML','API','GitHub','Claude','Codex']:return
  k=key(v);CAT[k]=v
  def apply(value):
   if markup:value=html.escape(html.unescape(value),quote=False)
