@@ -249,7 +249,7 @@
         "end": 4715
       },
       {
-        "value": "[ARCKHé AI] JSON corrompido, usando fallback:",
+        "value": "[ARCKHÉ AI] JSON corrompido, usando fallback:",
         "start": 4840,
         "end": 4883
       },
@@ -269,12 +269,12 @@
         "end": 5199
       },
       {
-        "value": "[ARCKHé AI] getItem falhou:",
+        "value": "[ARCKHÉ AI] getItem falhou:",
         "start": 5594,
         "end": 5619
       },
       {
-        "value": "[ARCKHé AI] setItem falhou (cota?):",
+        "value": "[ARCKHÉ AI] setItem falhou (cota?):",
         "start": 6102,
         "end": 6135
       },
@@ -289,17 +289,17 @@
         "end": 6227
       },
       {
-        "value": "[ARCKHé AI] removeItem falhou:",
+        "value": "[ARCKHÉ AI] removeItem falhou:",
         "start": 6488,
         "end": 6516
       },
       {
-        "value": "[ARCKHé AI] JSON.stringify falhou:",
+        "value": "[ARCKHÉ AI] JSON.stringify falhou:",
         "start": 7201,
         "end": 7233
       },
       {
-        "value": "[ARCKHé AI] debounce cb erro:",
+        "value": "[ARCKHÉ AI] debounce cb erro:",
         "start": 7567,
         "end": 7594
       },
@@ -394,7 +394,7 @@
         "end": 8806
       },
       {
-        "value": "[ARCKHé AI] notify:",
+        "value": "[ARCKHÉ AI] notify:",
         "start": 8953,
         "end": 8970
       },
@@ -434,7 +434,7 @@
         "end": 9908
       },
       {
-        "value": "[ARCKHé AI] emit falhou:",
+        "value": "[ARCKHÉ AI] emit falhou:",
         "start": 10022,
         "end": 10044
       },
@@ -769,12 +769,12 @@
         "end": 16947
       },
       {
-        "value": "[ARCKHé AI] applyPrefs:",
+        "value": "[ARCKHÉ AI] applyPrefs:",
         "start": 16979,
         "end": 17000
       },
       {
-        "value": "[ARCKHé AI] setPref: chave desconhecida",
+        "value": "[ARCKHÉ AI] setPref: chave desconhecida",
         "start": 17163,
         "end": 17200
       },
@@ -819,7 +819,7 @@
         "end": 17802
       },
       {
-        "value": "[ARCKHé AI] cyclePref: chave nao-ciclavel",
+        "value": "[ARCKHÉ AI] cyclePref: chave nao-ciclavel",
         "start": 17847,
         "end": 17886
       },
@@ -974,7 +974,7 @@
         "end": 24798
       },
       {
-        "value": "[ARCKHé AI] paintReadControls:",
+        "value": "[ARCKHÉ AI] paintReadControls:",
         "start": 24912,
         "end": 24940
       },
@@ -1049,7 +1049,7 @@
         "end": 25816
       },
       {
-        "value": "[ARCKHé AI] renderMeters:",
+        "value": "[ARCKHÉ AI] renderMeters:",
         "start": 25911,
         "end": 25934
       },
@@ -1379,7 +1379,7 @@
         "end": 34134
       },
       {
-        "value": "[ARCKHé AI] offsets falharam:",
+        "value": "[ARCKHÉ AI] offsets falharam:",
         "start": 34580,
         "end": 34607
       },
@@ -1549,7 +1549,7 @@
         "end": 38780
       },
       {
-        "value": "[ARCKHé AI] removeNote DOM:",
+        "value": "[ARCKHÉ AI] removeNote DOM:",
         "start": 39250,
         "end": 39275
       },
@@ -1579,7 +1579,7 @@
         "end": 40597
       },
       {
-        "value": "[ARCKHé AI] renderHighlights nota orfa:",
+        "value": "[ARCKHÉ AI] renderHighlights nota orfa:",
         "start": 41371,
         "end": 41408
       },
@@ -3319,7 +3319,7 @@
         "end": 66499
       },
       {
-        "value": "[ARCKHé AI] download falhou, fallback data-uri:",
+        "value": "[ARCKHÉ AI] download falhou, fallback data-uri:",
         "start": 66744,
         "end": 66789
       },
@@ -3689,7 +3689,7 @@
         "end": 75128
       },
       {
-        "value": "[ARCKHé AI] check feedback:",
+        "value": "[ARCKHÉ AI] check feedback:",
         "start": 75203,
         "end": 75228
       },

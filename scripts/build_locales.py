@@ -18,7 +18,7 @@ def unit(s,setter,markup=False,markdown=False):
  v=re.sub(r'(?<![\w])(?:[~.]?/)?(?:[\w.-]+/)+[\w.*-]*|\b[\w.-]+\.(?:md|csv|json|py|html|yaml|toml|js|zip)\b|\$[a-z][a-z0-9-]+|\bSKILL\.md\b',mask,v)
  v=html.unescape(v) if markup else v
  if not re.search(r'[A-Za-zÀ-ÿ]',re.sub(r'⟪P\d+⟫','',v)):return
- if v in ['ARCKHé AI','ARCKHé AI.PRO','ARCKHé AI','Laya','Jev','TypeSafe','Python','JSON','HTML','API','GitHub','Claude','Codex']:return
+ if v in ['ARCKHÉ AI','ARCKHÉ AI.PRO','ARCKHÉ AI','Laya','Jev','TypeSafe','Python','JSON','HTML','API','GitHub','Claude','Codex']:return
  k=key(v);CAT[k]=v
  def apply(value):
   if markup:value=html.escape(html.unescape(value),quote=False)
@@ -89,7 +89,7 @@ def langnav(s,root,rel,lang):
   nav.append(a)
  s.head.append(s.new_tag('link',rel='alternate',hreflang='x-default',href=base+rel.as_posix()))
  s.head.append(s.new_tag('link',rel='canonical',href=base+('' if lang=='pt' else lang+'/')+rel.as_posix()))
- style=s.new_tag('style',id='course-language-css');style.string='[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #38bdf8;outline-offset:4px}body{padding-bottom:75px}'
+ style=s.new_tag('style',id='course-language-css');style.string='[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #697B93;outline-offset:4px}body{padding-bottom:75px}'
  s.head.append(style);s.body.append(nav)
  sc=s.new_tag('script',attrs={'data-course-language-hash':''});sc.string="document.querySelectorAll('[data-course-languages] a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});";s.body.append(sc)
 def collect(root,lang):

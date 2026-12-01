@@ -17,7 +17,7 @@ def nav(rel,track):
  return f'''<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <nav class="site-nav" aria-label="Navegação principal"><div class="wrap nav-row">
 <a class="brand" href="{rel}index.html" aria-label="Agent Skills, início"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m11 7-8 9 8 9M21 7l8 9-8 9M18 4l-4 24" stroke="currentColor" stroke-width="2.5"/></svg><span class="brand-name">AGENT SKILLS</span></a>
-<a class="text-sky-400" href="https://linnoff88-dev.github.io/arckhe-agent-skills" target="_blank" rel="noopener">ARCKHé AI</a><div class="nav-links">{links}</div>
+<a class="text-sky-400" href="https://linnoff88-dev.github.io/arckhe-agent-skills/arckhe-agent-skills" target="_blank" rel="noopener">ARCKHÉ AI</a><div class="nav-links">{links}</div>
 <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema claro e escuro"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" stroke="currentColor" stroke-width="1.6"/></svg></button></div></nav>
 <div class="wrap studybar"><div class="tools"><button data-arckhe-journey-open>Minha jornada</button><button data-course-resume>Continuar leitura</button>{appearance()}</div>{meter('curso')}</div>'''
 def page(title,body,rel='',track=0,quiz=None):
@@ -29,8 +29,8 @@ def page(title,body,rel='',track=0,quiz=None):
 <html lang="pt-BR" class="dark"><head>
 <script>{anti}</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)} | Agent Skills · ARCKHé AI</title>
-<meta name="description" content="Curso completo de skills no Codex: engenharia reversa, gatilhos, liberdade, verificação, custo e melhoria contínua. Formato ARCKHé AI v2.">
+<title>{e(title)} | Agent Skills · ARCKHÉ AI</title>
+<meta name="description" content="Curso completo de skills no Codex: engenharia reversa, gatilhos, liberdade, verificação, custo e melhoria contínua. Formato ARCKHÉ AI v2.">
 <meta name="arckhe-course" content="{COURSE}"><meta name="course-root" content="{rel or './'}">
 <script type="application/json" data-arckhe-manifest>{json.dumps(manifest,ensure_ascii=False)}</script>
 <link rel="icon" href="{rel}assets/favicon.svg" type="image/svg+xml">
@@ -39,7 +39,7 @@ def page(title,body,rel='',track=0,quiz=None):
 {nav(rel,track)}
 <noscript><p class="wrap no-script">Você pode ler todas as aulas sem JavaScript. Progresso, notas e controles de aparência precisam de JavaScript.</p></noscript>
 <main id="conteudo" class="wrap">{body}</main>
-<footer><div class="wrap">Agent Skills · ARCKHé AI · v1.1.0 · Curso em português<br>Material educativo autoral baseado na referência indicada. Progresso salvo neste navegador; exporte uma cópia em Minha jornada.<br><a href="{rel}index.html#fontes">Referências e critérios editoriais</a> · <a href="{rel}materiais/kit-agent-skills.zip" download>Baixar kit de prática</a></div></footer>
+<footer><div class="wrap">Agent Skills · ARCKHÉ AI · v1.1.0 · Curso em português<br>Material educativo autoral baseado na referência indicada. Progresso salvo neste navegador; exporte uma cópia em Minha jornada.<br><a href="{rel}index.html#fontes">Referências e critérios editoriais</a> · <a href="{rel}materiais/kit-agent-skills.zip" download>Baixar kit de prática</a></div></footer>
 <dialog id="module-modal" aria-label="Leitura do módulo"><button data-close-modal>Fechar módulo</button><iframe title="Conteúdo completo do módulo"></iframe></dialog>
 {q}<script src="{rel}assets/learn.js"></script><script src="{rel}assets/course.js"></script>
 </body></html>'''
@@ -52,7 +52,7 @@ def diagram(labels,caption,uid,track=4,kind='flow'):
    if len(lines[-1]+' '+word)>20:lines.append(word)
    else:lines[-1]=(lines[-1]+' '+word).strip()
   yy=y+hh/2-(len(lines)-1)*9+5
-  return f'<g><rect x="{x}" y="{y}" width="{ww}" height="{hh}" rx="10" fill="#111827" stroke="{c if idx==0 else "#38bdf8"}" stroke-width="2"'+(f' filter="url(#{uid}-glow)"' if idx==0 else '')+'/>'+''.join(f'<text x="{x+ww/2}" y="{yy+j*19}" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600">{e(s)}</text>' for j,s in enumerate(lines))+'</g>'
+  return f'<g><rect x="{x}" y="{y}" width="{ww}" height="{hh}" rx="10" fill="#111827" stroke="{c if idx==0 else "#697B93"}" stroke-width="2"'+(f' filter="url(#{uid}-glow)"' if idx==0 else '')+'/>'+''.join(f'<text x="{x+ww/2}" y="{yy+j*19}" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600">{e(s)}</text>' for j,s in enumerate(lines))+'</g>'
  def line(d):return f'<path d="{d}" fill="none" stroke="{c}" opacity=".6" stroke-width="1.8" marker-end="url(#{uid}-arrow)"/>'
  bits=[]
  if kind=='cycle':
@@ -82,7 +82,7 @@ def sources():
  return '''<section id="fontes" class="source-box"><h2>Referências e critérios editoriais</h2><p>Os seis passos foram adaptados da transcrição fornecida pelo usuário do vídeo <a href="https://www.youtube.com/watch?v=9KOtMsZ9I28">Como Desenvolver Habilidades em Codex Melhor que 99% das Pessoas</a>. O vídeo é a referência metodológica; exemplos, exercícios, diagramas e laboratório foram desenvolvidos para este curso.</p><p>“Melhor que 99%” é o título da fonte, sem comprovação estatística apresentada neste material. Nomes, tempos e comparações do vídeo não são uma tabela atual de preços nem um ranking universal de modelos.</p><p>Referência técnica consultada em 21/09/2026: <a href="https://learn.chatgpt.com/docs/build-skills">OpenAI — Build skills</a>, para SKILL.md, escopos e acionamento; <a href="https://learn.chatgpt.com/docs/customization/overview">OpenAI — Customization</a>, para distinguir regras, skills e ferramentas. Opções disponíveis dependem da versão e da conta.</p><p>Índice do vídeo: fundamentos 00:15; engenharia reversa 02:02; tarefa e gatilho 03:39; liberdade 06:23; verificação 09:10; custo e esforço 12:34; bicicleta 14:03; demonstração e feedback 15:33–26:16. Estimativas de duração do curso incluem prática; não são medições de alunos.</p></section>'''
 def landing():
  steps=[('Engenharia reversa','comece pela saída'),('Tarefa e gatilho','delimite o trabalho'),('Nível de liberdade','regra ou julgamento'),('Verificação','mostre as evidências'),('Custo e esforço','compare com critérios'),('Método da bicicleta','aprenda com o uso')]
- hero='''<header class="hero hero-split"><div><span class="eyebrow">FORMAÇÃO PRÁTICA · CODEX · ARCKHé AI V2</span><h1>Ensine o agente.<br><span style="color:var(--primary)">Construa skills que funcionam.</span></h1><p class="lead">Transforme um bom resultado em um processo que você consegue repetir, verificar e melhorar.</p><p class="muted">Do primeiro SKILL.md a uma entrega com evidências: explicações visuais, prática guiada e um projeto completo.</p><div class="actions"><a class="btn cta" href="curso/trilha1/modulo-1-1.html">Começar o curso <span aria-hidden="true">→</span></a><a class="btn" href="#trilhas">Explorar as trilhas</a></div></div><div class="hero-panel"><span class="eyebrow">O MÉTODO EM SEIS PASSOS</span><h2>Uma receita. Um ciclo de melhoria.</h2><div class="source-to-skill">'''+''.join(f'<div class="recipe-line"><span class="num">0{i}</span><span>{a}</span><small>{b}</small></div>' for i,(a,b) in enumerate(steps,1))+'''</div><div class="code-preview"><code>entrada → procedimento → saída → evidência<br>                       ↑________ feedback</code></div></div></header>'''
+ hero='''<header class="hero hero-split"><div><span class="eyebrow">FORMAÇÃO PRÁTICA · CODEX · ARCKHÉ AI V2</span><h1>Ensine o agente.<br><span style="color:var(--primary)">Construa skills que funcionam.</span></h1><p class="lead">Transforme um bom resultado em um processo que você consegue repetir, verificar e melhorar.</p><p class="muted">Do primeiro SKILL.md a uma entrega com evidências: explicações visuais, prática guiada e um projeto completo.</p><div class="actions"><a class="btn cta" href="curso/trilha1/modulo-1-1.html">Começar o curso <span aria-hidden="true">→</span></a><a class="btn" href="#trilhas">Explorar as trilhas</a></div></div><div class="hero-panel"><span class="eyebrow">O MÉTODO EM SEIS PASSOS</span><h2>Uma receita. Um ciclo de melhoria.</h2><div class="source-to-skill">'''+''.join(f'<div class="recipe-line"><span class="num">0{i}</span><span>{a}</span><small>{b}</small></div>' for i,(a,b) in enumerate(steps,1))+'''</div><div class="code-preview"><code>entrada → procedimento → saída → evidência<br>                       ↑________ feedback</code></div></div></header>'''
  body=hero+stats([('4','trilhas progressivas'),('8','módulos completos'),('48','tópicos com prática'),('7–9 h','estimativa com exercícios')])
  body+='<section id="trilhas"><div class="section-intro"><div><span class="eyebrow">SEU PERCURSO</span><h2>Da intenção à skill verificável.</h2></div><p>Siga na ordem para construir o projeto. Já conhece o básico? Entre pela trilha que resolve sua próxima dificuldade.</p></div><div class="track-grid">'
  for i,(title,desc,col,num) in enumerate(TRACKS,1):

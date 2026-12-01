@@ -1,10 +1,10 @@
 'use strict';
 window.toggleTopic=function(button){const panel=document.getElementById(button.getAttribute('aria-controls'));const open=button.getAttribute('aria-expanded')!=='true';button.closest('.module-card').querySelectorAll('.topic-toggle').forEach(b=>{b.setAttribute('aria-expanded','false');document.getElementById(b.getAttribute('aria-controls')).classList.remove('active');});panel.classList.toggle('active',open);button.setAttribute('aria-expanded',String(open));};
 function startCourse(){
- if(!window.ARCKHé AI)return;
- const q=document.getElementById('quiz-data');if(q){const def=JSON.parse(q.textContent);ARCKHé AI.registerCheck(def.id,def);}
- ARCKHé AI.init();document.documentElement.classList.add('js');
- document.querySelectorAll('[data-course-resume]').forEach(b=>b.addEventListener('click',()=>{if(!ARCKHé AI.resume()){const root=new URL(document.querySelector('meta[name=course-root]').content,location.href);location.href=new URL('curso/trilha1/modulo-1-1.html',root).href;}}));
+ if(!window.ARCKHÉ AI)return;
+ const q=document.getElementById('quiz-data');if(q){const def=JSON.parse(q.textContent);ARCKHÉ AI.registerCheck(def.id,def);}
+ ARCKHÉ AI.init();document.documentElement.classList.add('js');
+ document.querySelectorAll('[data-course-resume]').forEach(b=>b.addEventListener('click',()=>{if(!ARCKHÉ AI.resume()){const root=new URL(document.querySelector('meta[name=course-root]').content,location.href);location.href=new URL('curso/trilha1/modulo-1-1.html',root).href;}}));
  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const text=document.getElementById(b.dataset.copy).textContent;let ok=false;try{if(navigator.clipboard){await navigator.clipboard.writeText(text);ok=true;}}catch{}if(!ok){const t=document.createElement('textarea');t.value=text;document.body.append(t);t.select();ok=document.execCommand('copy');t.remove();}b.textContent=ok?"Copiado":"Selecciona el ejemplo para copiarlo";setTimeout(()=>b.textContent="Copiar ejemplo",1800);}));
  const modal=document.getElementById('module-modal');let opener=null;
  document.querySelectorAll('[data-open-modal]').forEach(b=>b.addEventListener('click',()=>{opener=b;modal.querySelector('iframe').src=b.dataset.openModal;modal.showModal();}));

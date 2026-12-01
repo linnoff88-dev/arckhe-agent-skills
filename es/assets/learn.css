@@ -1,5 +1,5 @@
 /* =============================================================================
-   ARCKHé AI · formato-curso-v2 · learn.css
+   ARCKHÉ AI · formato-curso-v2 · learn.css
    Camada de aprendizagem + sistema de temas (DESIGN-SPEC §3).
 
    ARQUITETURA DE COR EM 3 NÍVEIS (web.dev):
@@ -57,7 +57,7 @@ html {
   --c-cyan-s: 16%;
   --c-cyan-l: 48%;
 
-  /* Sky — links externos ARCKHé AI */
+  /* Sky — links externos ARCKHÉ AI */
   --c-sky-h: 212;
   --c-sky-s: 16%;
   --c-sky-l: 48%;
@@ -1170,7 +1170,7 @@ html[data-reduced-motion="reduce"] *::after {
   box-shadow: 0 1px 2px hsl(220 40% 4% / 0.15);
 }
 
-/* paleta de acento — 6 cores de trilha ARCKHé AI (travada na família) */
+/* paleta de acento — 6 cores de trilha ARCKHÉ AI (travada na família) */
 .arckhe-accent-grid {
   display: grid;
   grid-template-columns: repeat(6, 1fr);

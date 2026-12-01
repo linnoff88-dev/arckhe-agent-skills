@@ -1,4 +1,6 @@
-# Agent Skills · Codex — ARCKHé AI v2
+[![arckhe-agent-skills — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agent-skills/)
+
+# Agent Skills · Codex — ARCKHÉ AI v2
 
 Curso completo em português, inglês e espanhol baseado nos seis passos da transcrição fornecida de [Como Desenvolver Habilidades em Codex Melhor que 99% das Pessoas](https://www.youtube.com/watch?v=9KOtMsZ9I28).
 
@@ -59,9 +61,9 @@ Versão **1.1.0**. Formato e assets de base: skill `formato-curso-v2`, com corre
 A geração dos idiomas usa BeautifulSoup (`pip install beautifulsoup4`) e dicionários versionados, sem API. `scripts/acquire_locales.py` é uma ferramenta opcional de manutenção com chamadas pagas via OpenRouter e chave carregada em runtime; não é necessário executá-la para estudar ou reconstruir esta versão.
 
 <!-- arckhe-backlink:v1 -->
-## Mais no ARCKHé AI
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agent-skills/curso/trilha1/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agent-skills/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agent-skills/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agent-skills/cursos/281-agent-skills-crie-skills-verificaveis-no-codex/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agent-skills/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agent-skills/cursos/)
 <!-- /arckhe-backlink:v1 -->
