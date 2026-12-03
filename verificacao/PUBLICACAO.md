@@ -7,7 +7,7 @@ Pushes aceitos:
 - Curso linnoff88-dev/agent-skills: caafd20 (conteúdo v1.1.0).
 - Portal NeiMaldaner/portal: ca8307b — catálogo, novidades, trilha Codex, entradas EN/ES e feed traduzido.
 - Busca linnoff88-dev/arckhebuscas: 1baa4cb.
-- PRO linnoff88-dev/arckhepro: 33a8cb9.
+- PRO linnoff88-dev/ARCKHÉ AI: 33a8cb9.
 
 Base PRO: 18.354 itens; resumo 2.463, curso 282, clip 12.373, wiki 157, projeto 240, live 1.393, telegram 6, prompt 1.440. Agent Skills presente e classificado.
 
