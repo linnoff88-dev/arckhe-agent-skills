@@ -1,5 +1,5 @@
 
-> portal-inema@0.3.0 test
+> portal-arckhé@0.3.0 test
 > node --test tests/*.mjs
 
 ✔ manifest lists the actual declared WebMCP tools without claiming execution (0.714478ms)
@@ -10,7 +10,7 @@
 ✔ os três dicionários têm exatamente as mesmas chaves (1.712925ms)
 ✔ nenhum valor vazio ou não-string (0.849086ms)
 ✔ pt.json tem as chaves usadas pelo Portal (0.177392ms)
-✔ translated-courses.ts: ids únicos por locale e url github.io ou inema (0.316655ms)
+✔ translated-courses.ts: ids únicos por locale e url github.io ou arckhé (0.316655ms)
 ℹ tests 9
 ℹ suites 0
 ℹ pass 9
